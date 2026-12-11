@@ -77,3 +77,15 @@ Actualmente dedico tiempo a:
 [Ver todos mis repositorios](https://github.com/mojial?tab=repositories)
 
 </div>
+
+---
+
+## Connect with me
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/moises-jimenez-albiach/" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
+</a>
+
+</div>
