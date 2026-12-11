@@ -52,22 +52,12 @@ Actualmente dedico tiempo a:
 | [Random User Generator](https://github.com/mojial/Gestor-de-Usuarios-Aleatorios-RandomAPI) | Aplicación web que genera perfiles aleatorios mediante una API externa. | JavaScript · HTML · CSS · API |
 | [La Ambrosía Burgers](https://github.com/mojial/la-ambrosia-burgers) | Diseño web responsive para un restaurante. | HTML · CSS · JavaScript · Bootstrap |
 
-## Estadísticas de GitHub
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=mojial&show_icons=true&hide_border=true&theme=transparent&locale=es" alt="Estadísticas de GitHub" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mojial&layout=compact&hide_border=true&theme=transparent&locale=es" alt="Lenguajes más utilizados" />
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=mojial&theme=github-compact&hide_border=true&area=true" alt="Actividad de GitHub" />
-
-</div>
-
 ---
 
 <div align="center">
 
 **Siempre aprendiendo. Siempre construyendo.**
+
+[Ver todos mis repositorios](https://github.com/mojial?tab=repositories)
 
 </div>
