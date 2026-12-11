@@ -52,23 +52,19 @@ Actualmente dedico tiempo a:
 <img src="https://img.shields.io/badge/ChatGPT-OpenAI-74aa9c?style=flat-square&logo=openai&logoColor=white" alt="ChatGPT" />
 <img src="https://img.shields.io/badge/Codex-OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="Codex" />
 <img src="https://img.shields.io/badge/Claude_Code-Anthropic-d97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code" />
-<a href="https://www.linkedin.com/in/mois%C3%A9s-jim%C3%A9nez-albiach-5414332a7/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 
-<sub>Git · GitHub · Visual Studio Code · ChatGPT · Codex · Claude Code · LinkedIn</sub>
+<sub>Git · GitHub · Visual Studio Code · ChatGPT · Codex · Claude Code</sub>
 
 </div>
 
 
-## Redes sociales
+**Redes sociales**
 
 <div align="center">
 
 <a href="https://www.linkedin.com/in/mois%C3%A9s-jim%C3%A9nez-albiach-5414332a7/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" height="64" alt="LinkedIn" />
+  <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" alt="LinkedIn" />
 </a>
-
-<br />
-<sub>LinkedIn</sub>
 
 </div>
 
