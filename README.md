@@ -89,9 +89,6 @@ Actualmente dedico tiempo a:
 
 </div>
 
----
-
-## Connect with me
 
 <div align="center">
 
