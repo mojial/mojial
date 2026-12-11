@@ -47,7 +47,13 @@ Actualmente dedico tiempo a:
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git, GitHub y Visual Studio Code" />
 
-<sub>Git · GitHub · Visual Studio Code · Codex · Claude Code</sub>
+<br />
+
+<img src="https://img.shields.io/badge/ChatGPT-OpenAI-74aa9c?style=flat-square&logo=openai&logoColor=white" alt="ChatGPT" />
+<img src="https://img.shields.io/badge/Codex-OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="Codex" />
+<img src="https://img.shields.io/badge/Claude_Code-Anthropic-d97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code" />
+
+<sub>Git · GitHub · Visual Studio Code · ChatGPT · Codex · Claude Code</sub>
 
 </div>
 
