@@ -84,7 +84,7 @@ Actualmente dedico tiempo a:
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/moises-jimenez-albiach/" target="_blank">
+<a href="https://www.linkedin.com/in/mois%C3%A9s-jim%C3%A9nez-albiach-5414332a7/" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
 </a>
 
