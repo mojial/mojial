@@ -55,16 +55,15 @@ Actualmente dedico tiempo a:
 
 <sub>Git · GitHub · Visual Studio Code · ChatGPT · Codex · Claude Code</sub>
 
-</div>
-
+<br />
 
 **Redes sociales**
-
-<div align="center">
 
 <a href="https://www.linkedin.com/in/mois%C3%A9s-jim%C3%A9nez-albiach-5414332a7/" target="_blank">
   <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" alt="LinkedIn" />
 </a>
+
+<br />
 
 </div>
 
