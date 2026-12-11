@@ -31,13 +31,23 @@ Actualmente dedico tiempo a:
 
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,angular,bootstrap&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, Angular y Bootstrap" />
 
+<sub>HTML · CSS · JavaScript · TypeScript · Angular · Bootstrap</sub>
+
+<br />
+
 **Backend y automatización**
 
-<img src="https://skillicons.dev/icons?i=python,firebase,nodejs&theme=dark" alt="Python, Firebase y Node.js" />
+<img src="https://skillicons.dev/icons?i=python,supabase,nodejs&theme=dark" alt="Python, Supabase y Node.js" />
 
-**Herramientas**
+<sub>Python · Supabase · Node.js</sub>
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark" alt="Git, GitHub, VS Code y Linux" />
+<br />
+
+**Herramientas de desarrollo**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git, GitHub y Visual Studio Code" />
+
+<sub>Git · GitHub · Visual Studio Code · Codex · Claude Code</sub>
 
 </div>
 
