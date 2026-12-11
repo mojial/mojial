@@ -6,6 +6,12 @@
 
 Construyo aplicaciones, herramientas y sistemas que convierten ideas en soluciones funcionales.
 
+<div align="center">
+
+<img src="assets/linkedin-banner.webp" alt="Moisés Jiménez Albiach — workspace banner" width="100%" />
+
+</div>
+
 </div>
 
 ---
